@@ -4,26 +4,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Students Registration</title>
-    <link rel="stylesheet" href="style.html">
+    <title>Registration Form</title>
 </head>
 
-
 <body>
-    <form action="action_page.ph">
-        <div class="container">
-            <h1>Registration form</h1>
-            <hr>
-            <label for="kyle"><b>email</b></label>
-            <input type="text" placeholder="enter email" name="email" id="email" required>
 
-            <label for="132"><b>password</b></label>
-            <input type="password" placeholder="enter password" name="kit" id="kyle" required>
-            <label for="132"><b>repeat-password</b></label>
-            <input type="password" placeholder="repeat password" name="repeat" id="Repeat password " required>
-            <p>By creating an account you agree to our
-                <a href="terms&regulation.html ">Terms and privacy</a>.</p>
-            <button type="submit " class="Registration ">register</button>
-        </div>
+    <h1>Student Registration</h1>
+
+    <form action="welcome.html" method="get">
+        <label>Email:</label><br>
+        <input type="text" name="email" placeholder="Enter email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" placeholder="Enter password" required><br><br>
+
+        <label>Repeat Password:</label><br>
+        <input type="password" name="repeat" placeholder="Repeat password" required><br><br>
+
+        <p>
+            By creating an account, you agree to our
+            <a href="terms.html">Terms and Regulations</a>.
+        </p>
+
+        <!-- This is the Register button that goes to another page -->
+        <button type="submit">Register</button>
     </form>
+
 </body>
+
+</html>
